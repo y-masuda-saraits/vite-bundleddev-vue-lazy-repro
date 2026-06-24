@@ -1,0 +1,12 @@
+Build error: Build failed with 1 error:
+
+[plugin vite:vue] /path/to/repro/src/LazyView.vue?rolldown-lazy=1
+RolldownError: At least one <template> or <script> is required in a single file component. /path/to/repro/src/LazyView.vue
+SyntaxError: At least one <template> or <script> is required in a single file component. /path/to/repro/src/LazyView.vue
+    at Object.parse$1 [as parse] (.../node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1894:7)
+    at createDescriptor (.../node_modules/@vitejs/plugin-vue/dist/index.mjs:50:42)
+    at transformMain (.../node_modules/@vitejs/plugin-vue/dist/index.mjs:1299:33)
+    at TransformPluginContextImpl.handler (.../node_modules/@vitejs/plugin-vue/dist/index.mjs:1710:27)
+    at TransformPluginContextImpl.handler (.../node_modules/vite/dist/node/chunks/node.js:32818:13)
+    at plugin (.../node_modules/rolldown/dist/shared/bindingify-input-options-AEyVBGgK.mjs:1185:30)
+    at plugin.<computed> (.../node_modules/rolldown/dist/shared/bindingify-input-options-AEyVBGgK.mjs:1633:18)
